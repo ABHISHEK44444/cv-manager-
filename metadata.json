@@ -1,0 +1,5 @@
+{
+  "name": " CV Manager ",
+  "description": "A smart CV parsing and filtering system powered by Gemini AI. Upload resumes, auto-extract data, and find the perfect candidate using semantic search.",
+  "requestFramePermissions": []
+}
